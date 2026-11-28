@@ -38,7 +38,7 @@ MountMortar1FInside_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 31, 9, BGEVENT_ITEM, MountMortar1FInsideHiddenMaxRepel
+	bg_event 31,  9, BGEVENT_ITEM, MountMortar1FInsideHiddenMaxRepel
 
 	def_object_events
 	object_event 21, 43, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, MountMortar1FBoulder, -1
