@@ -1036,7 +1036,7 @@ Script_randomwildmon:
 	ret
 
 Script_loadtemptrainer:
-	ld a, (1 << BATTLESCRIPT_SCRIPTED_F) | (1 << BATTLESCRIPT_WILD_F)
+	ld a, (1 << BATTLESCRIPT_SCRIPTED_F) | (1 << BATTLESCRIPT_TRAINER_F)
 	ld [wBattleScriptFlags], a
 	ld a, [wTempTrainerClass]
 	ld [wOtherTrainerClass], a
@@ -1054,7 +1054,7 @@ Script_loadwildmon:
 	ret
 
 Script_loadtrainer:
-	ld a, (1 << BATTLESCRIPT_SCRIPTED_F) | (1 << BATTLESCRIPT_WILD_F)
+	ld a, (1 << BATTLESCRIPT_SCRIPTED_F) | (1 << BATTLESCRIPT_TRAINER_F)
 	ld [wBattleScriptFlags], a
 	call GetScriptByte
 	ld [wOtherTrainerClass], a
@@ -1090,7 +1090,7 @@ Script_reloadmapafterbattle:
 	jp ScriptJump
 
 .notblackedout
-	bit BATTLESCRIPT_WILD_F, d
+	bit BATTLESCRIPT_TRAINER_F, d
 	jr z, .was_wild
 	farcall MomTriesToBuySomething
 	jr .done
